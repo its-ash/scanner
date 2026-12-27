@@ -19,7 +19,7 @@ class HomeScreen extends ConsumerWidget {
     final recent = ref.watch(documentListProvider).valueOrNull?.take(_recentCount).toList() ?? [];
 
     return Scaffold(
-      appBar: AppBar(title: const Text('Scanbox')),
+      appBar: AppBar(title: const Text('Folio')),
       body: ListView(
         padding: const EdgeInsets.all(UiSpace.lg),
         children: [

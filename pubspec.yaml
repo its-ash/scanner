@@ -35,8 +35,7 @@ dependencies:
 
   # Shared design system
   theme:
-    git:
-      url: https://github.com/its-ash/theme
+    path: ../theme
 
   # State management
   flutter_riverpod: ^2.6.1

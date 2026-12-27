@@ -19,9 +19,7 @@ class SettingsScreen extends StatelessWidget {
           const UiAppearanceSection(),
           const SizedBox(height: 16),
           // No INTERNET permission: the row opens the latest APK download in the browser.
-          const UiUpdateSection(storeId: 'scanbox', checkForUpdates: false),
-          const SizedBox(height: 16),
-          const UiDeveloperSection(),
+          const UiUpdateSection(storeId: 'folio', checkForUpdates: false),
           const SizedBox(height: 24),
         ],
       ),

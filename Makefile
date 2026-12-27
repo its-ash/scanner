@@ -1,4 +1,4 @@
-STORE_ID := scanbox
+STORE_ID := folio
 
 .PHONY: run build clean
 
@@ -13,4 +13,10 @@ clean:
 	rm -rf dist
 
 # deploy, release, bump, store-check, store-meta, version
+EXTRA_ASSETS := dist/scanbox.apk
+RELEASE_DEPS := legacy-asset
+
+legacy-asset:
+	@mkdir -p dist && cp "$(APK)" dist/scanbox.apk
+
 include store.mk
