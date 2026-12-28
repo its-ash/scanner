@@ -31,7 +31,7 @@ class ScanboxApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return const UiApp(
-      title: 'Folio',
+      title: 'Scanner',
       home: MainShell(),
       onGenerateRoute: AppRouter.onGenerateRoute,
     );

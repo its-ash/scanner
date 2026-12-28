@@ -5,7 +5,7 @@ enum ScanFilter { original, magicColor, blackAndWhite, grayscale, strongContrast
 class AppConstants {
   AppConstants._();
 
-  static const String appName = 'Folio';
+  static const String appName = 'Scanner';
   static const String documentsDirName = 'snappdf_documents';
   static const String thumbnailsDirName = 'snappdf_thumbnails';
   static const double jpegQuality = 92;

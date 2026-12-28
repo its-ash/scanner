@@ -1,8 +1,8 @@
-# Folio
+# Scanner
 
 Turn your camera into an offline document scanner.
 
-**[Website](https://folio.itsash.in)** · **[Download APK](https://github.com/its-ash/folio/releases/latest/download/folio.apk)** · Get it in **[Ash Store](https://store.itsash.in)**
+**[Website](https://scanner.itsash.in)** · **[Download APK](https://github.com/its-ash/scanner/releases/latest/download/scanner.apk)** · Get it in **[Ash Store](https://store.itsash.in)**
 
 ## Features
 
@@ -20,8 +20,8 @@ Turn your camera into an offline document scanner.
 
 ## Install
 
-- **Ash Store**: install [Ash Store](https://store.itsash.in) once, then install and update Folio from it.
-- **APK**: download the [latest APK](https://github.com/its-ash/folio/releases/latest/download/folio.apk) on your phone and open it. Allow your browser to install unknown apps if Android asks.
+- **Ash Store**: install [Ash Store](https://store.itsash.in) once, then install and update Scanner from it.
+- **APK**: download the [latest APK](https://github.com/its-ash/scanner/releases/latest/download/scanner.apk) on your phone and open it. Allow your browser to install unknown apps if Android asks.
 
 Requires Android 6.0 (API 23) or later.
 
@@ -39,7 +39,7 @@ make deploy   # bump version, build, tag, push, GitHub release (see store.mk)
 
 `make deploy` follows the Ash Store kit (`store.mk`, `store.json`): it bumps the
 version in `pubspec.yaml`, builds, commits, tags `vX.Y.Z`, pushes, and publishes
-a GitHub release with `folio.apk`. Ash Store and the website pick up the new
+a GitHub release with `scanner.apk`. Ash Store and the website pick up the new
 version from that release.
 
 ## Project layout

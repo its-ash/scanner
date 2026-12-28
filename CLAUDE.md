@@ -1,4 +1,4 @@
-# Folio (formerly SnapPDF)
+# Scanner (formerly SnapPDF)
 
 The folder, Dart package `snappdf`, Android package `com.ashvini.snappdf` and the
 storage folders `snappdf_documents/` / `snappdf_thumbnails/` keep their old names on
@@ -33,9 +33,9 @@ Shared design system: `theme` package (git dependency, `its-ash/theme`) — v2 A
 
 - `make run` — `flutter run`
 - `make build` — `flutter build apk --release`
-- `make deploy` — Ash Store release (from `store.mk`): bump version, build, commit, tag, push, GitHub release with `folio.apk`.
+- `make deploy` — Ash Store release (from `store.mk`): bump version, build, commit, tag, push, GitHub release with `scanner.apk`.
 
 ## Release (Ash Store)
-- Published through the Ash Store kit: `store.json` (id `scanbox`, repo its-ash/folio), `store.mk`, `index.html` + `CNAME` (`folio.itsash.in`). See `../ash-store/store-kit/STORE.md`.
-- `make deploy` = bump version → build → commit, tag `vX.Y.Z`, push → GitHub release with `folio.apk` → repo topics, homepage, Pages. Never create releases, tags or asset names by hand.
+- Published through the Ash Store kit: `store.json` (id `scanbox`, repo its-ash/scanner), `store.mk`, `index.html` + `CNAME` (`scanner.itsash.in`). See `../ash-store/store-kit/STORE.md`.
+- `make deploy` = bump version → build → commit, tag `vX.Y.Z`, push → GitHub release with `scanner.apk` → repo topics, homepage, Pages. Never create releases, tags or asset names by hand.
 - Do not edit `store.mk` here. Edit `../ash-store/store-kit/store.mk`, then run `make store-sync` at the workspace root.
